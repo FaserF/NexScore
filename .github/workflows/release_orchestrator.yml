@@ -214,7 +214,7 @@ jobs:
           echo "$SHA" > build/app/outputs/flutter-apk/app-release.apk.sha256
         working-directory: nexscore
       - name: Upload APK
-        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: NexScore-Android
           path: nexscore/build/app/outputs/flutter-apk/app-release.apk*
@@ -258,7 +258,7 @@ jobs:
             --dart-define=GITHUB_REPOSITORY_URL="https://api.github.com/repos/${{ github.repository }}"
         working-directory: nexscore
       - name: Upload IPA (Artifacts)
-        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: NexScore-iOS
           path: nexscore/build/ios/ipa/*.ipa
@@ -298,7 +298,7 @@ jobs:
         working-directory: nexscore
 
       - name: Upload Web Artifact
-        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: nexscore-release-web
           path: nexscore/build/web
