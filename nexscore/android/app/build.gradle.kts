@@ -34,6 +34,12 @@ android {
         }
     }
 
+    kotlin {
+        compilerOptions {
+            jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17)
+        }
+    }
+
 
 
     signingConfigs {
@@ -77,5 +83,9 @@ flutter {
 }
 
 
-// Redundant kotlin { jvmToolchain(17) } removed to avoid conflicts
+tasks.withType<org.jetbrains.kotlin.gradle.tasks.KotlinCompile>().configureEach {
+    compilerOptions {
+        jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17)
+    }
+}
 
