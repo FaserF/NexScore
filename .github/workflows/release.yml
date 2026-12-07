@@ -93,7 +93,7 @@ jobs:
   release:
     needs: prepare
     if: always() && (github.event_name == 'push' || needs.prepare.result == 'success')
-    uses: FaserF/repo-template/.github/workflows/reusable-release.yml@72cb9b08a0f3aafed2dcf55d497d08197788d484 # v1
+    uses: FaserF/repo-template/.github/workflows/reusable-release.yml@bef0fcfe96d8ca84c2af28c77868826a3aa09a6c # v1
     with:
       tag_name: ${{ github.event_name == 'workflow_dispatch' && needs.prepare.outputs.tag_name || github.ref_name }}
       draft: ${{ github.event_name == 'workflow_dispatch' && inputs.draft || false }}
