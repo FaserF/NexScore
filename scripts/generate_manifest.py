@@ -26,7 +26,7 @@ def scan_dart_files(lib_path):
                 try:
                     with open(full_path, encoding='utf-8') as f:
                         content = f.read()
-                except Exception:
+                except (OSError, UnicodeDecodeError):
                     content = ""
 
                 # Extract class names
@@ -95,7 +95,7 @@ def main():
                 pubspec_data = yaml.safe_load(f)
                 dependencies = pubspec_data.get('dependencies', {})
                 dev_dependencies = pubspec_data.get('dev_dependencies', {})
-        except Exception as e:
+        except (OSError, UnicodeDecodeError, yaml.YAMLError) as e:
             print(f"Error reading pubspec.yaml: {e}")
 
     # Generate project_manifest.json
