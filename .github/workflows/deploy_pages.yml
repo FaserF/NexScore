@@ -95,20 +95,20 @@ jobs:
         working-directory: nexscore
 
       - name: Setup Python
-        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        uses: actions/setup-python@v7
         with:
-          python-version: '3.x'
+          python-version: '3.14'
 
-      - name: Install MkDocs Material
-        run: pip install mkdocs-material mkdocs-material-extensions pymdown-extensions
+      - name: Install Pages Dependencies
+        run: python -c "import yaml" 2>/dev/null || pip install pyyaml --quiet
 
-      - name: Copy Assets for MkDocs
+      - name: Copy Assets for Docs
         run: |
           mkdir -p docs/assets
           cp -r assets/* docs/assets/
 
-      - name: Build MkDocs
-        run: mkdocs build
+      - name: Build Glassmorphic Documentation Site
+        run: python3 scripts/render_pages.py --root . --out ./site --write
 
       - name: Prepare Deployment Directory
         run: |

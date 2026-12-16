@@ -485,7 +485,7 @@ flutter run -d iphone    # iOS
 |---|---|
 | [`lib/features/auth/presentation/profile_screen.dart`](../nexscore/lib/features/auth/presentation/profile_screen.dart) | Auth UI, login buttons, provider detection |
 | [`lib/core/sync/gist_sync_service.dart`](../nexscore/lib/core/sync/gist_sync_service.dart) | GitHub Gist backup/restore API |
-| [`web/index.html`](../nexscore/web/index.html) | Firebase SDK + config for web |
+| [`web/index.html`](https://github.com/FaserF/NexScore/blob/main/nexscore/web/index.html) | Firebase SDK + config for web |
 | [`android/app/google-services.json`](../nexscore/android/app/) | Firebase config for Android (you create this) |
 | [`ios/Runner/GoogleService-Info.plist`](../nexscore/ios/Runner/) | Firebase config for iOS (you create this) |
 | [`Dockerfile`](../nexscore/Dockerfile) | Web build + serve |
