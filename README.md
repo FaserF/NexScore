@@ -1,9 +1,23 @@
-<p align="center">
-  <img src="assets/logo.png" width="120" alt="NexScore Logo">
-</p>
-
+<!-- readme:header-start -->
 # NexScore
 
+<!-- ha-marketplace:exclude-start -->
+[![CI](https://github.com/FaserF/NexScore/actions/workflows/ci.yml/badge.svg)](https://github.com/FaserF/NexScore/actions/workflows/ci.yml)
+[![GitHub Release](https://img.shields.io/github/v/release/FaserF/NexScore?style=flat-square)](https://github.com/FaserF/NexScore/releases)
+[![License](https://img.shields.io/github/license/FaserF/NexScore.svg?style=flat-square)](LICENSE)
+[![Hermes Agent](https://img.shields.io/badge/managed_by-Hermes_Fleet_AI-blue.svg)](https://github.com/apps/faserf-hermes-agent)
+[![Documentation](https://img.shields.io/badge/docs-Material--MkDocs-blue.svg?style=flat-square)](https://faserf.github.io/NexScore/)
+<!-- ha-marketplace:exclude-end -->
+
+## 🧭 Quick Links
+
+| | | | |
+| :--- | :--- | :--- | :--- |
+| [📖 Docs](https://faserf.github.io/NexScore/) | [✨ Features](#-features) | [📦 Installation](#-installation) | [🐛 Issues](https://github.com/FaserF/NexScore/issues) |
+| [🛡️ Security](SECURITY.md) | [🤝 Contributing](#-contributing) | [❤️ Support](#-support-this-project) | [📄 License](#-license) |
+<!-- readme:header-end -->
+
+<!-- readme:custom-start -->
 <p align="center">
   <strong>A professional, high-performance cross-platform score tracker for your favorite card and board games.</strong><br>
   Available on <strong>Android</strong> · <strong>iOS</strong> · <strong><a href="https://faserf.github.io/NexScore/">Web (PWA)</a></strong>
@@ -105,3 +119,44 @@ We follow a high-standard "Clean Code" policy.
 Audio assets provided by researchers from the `rse/soundfx` collection and creators on FreeSound.org. See **[Audio Credits](docs/audio_credits.md)** for details.
 
 Licensed under [MIT](LICENSE).
+<!-- readme:custom-end -->
+
+<!-- readme:install-start -->
+## 📦 Installation
+
+```bash
+git clone https://github.com/FaserF/NexScore.git
+cd repo
+```
+<!-- readme:install-end -->
+
+<!-- readme:support-start -->
+## ❤️ Support This Project
+
+> I maintain this project in my **free time** — bug hunting, new features, and testing on real hardware. Every donation helps keep open-source projects independent and 100% free.
+
+<div align="center">
+
+[![GitHub Sponsors](https://img.shields.io/badge/Sponsor%20on-GitHub-%23EA4AAA?style=for-the-badge&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/FaserF)&nbsp;&nbsp;
+[![PayPal](https://img.shields.io/badge/Donate%20via-PayPal-%2300457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/FaserF)
+
+</div>
+<!-- readme:support-end -->
+
+<!-- readme:footer-start -->
+## 🤖 Autonomous Agent Commands
+
+Interact with `faserf-hermes-agent[bot]` in issues and pull requests:
+
+- `@faserf-hermes-agent review` — Request an on-demand automated code review.
+- `@faserf-hermes-agent resolve` — Request autonomous investigation and bugfix PR generation.
+- `@faserf-hermes-agent help` — Display supported commands and capabilities.
+
+## 🤝 Contributing
+
+Contributions, issues, and feature requests are welcome via the [issues page](https://github.com/FaserF/NexScore/issues).
+
+## 📄 License
+
+Distributed under the [MIT License](LICENSE).
+<!-- readme:footer-end -->
