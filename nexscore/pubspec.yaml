@@ -40,7 +40,7 @@ dependencies:
   flutter_web_plugins:
     sdk: flutter
   pdf: ^3.11.1
-  printing: ^5.13.2
+  printing: ^6.0.0
   signature: 6.4.0
   flutter_local_notifications: ^23.0.0
   file_picker: ^13.0.0
