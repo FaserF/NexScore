@@ -2,11 +2,11 @@
   function loadTelegramWidgets() {
     const containers = document.querySelectorAll(".telegram-widget");
     if (!containers.length) return;
-    const theme = document.documentElement.getAttribute("data-theme") === "light" ? "light" : "dark";
+    const theme = document.documentElement.getAttribute("data-faserf-theme") === "light" ? "light" : "dark";
     containers.forEach((el) => {
       const post = el.getAttribute("data-post") || "";
       if (!post) return;
-      if (el.getAttribute("data-loaded") === "true" && el.getAttribute("data-theme") === theme) return;
+      if (el.getAttribute("data-loaded") === "true" && el.getAttribute("data-faserf-theme") === theme) return;
       const script = document.createElement("script");
       script.src = "https://telegram.org/js/telegram-widget.js?22";
       script.setAttribute("data-telegram-post", post);
@@ -16,7 +16,7 @@
       el.innerHTML = "";
       el.appendChild(script);
       el.setAttribute("data-loaded", "true");
-      el.setAttribute("data-theme", theme);
+      el.setAttribute("data-faserf-theme", theme);
     });
   }
   document.addEventListener("DOMContentLoaded", loadTelegramWidgets);

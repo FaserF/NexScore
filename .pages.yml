@@ -1,2 +1,5 @@
-﻿features:
+﻿eco: app
+type: flutter
+branch: main
+features:
   mermaid: true

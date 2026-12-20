@@ -3,16 +3,40 @@ name: CI
 on:
   push:
     branches: [main, master]
+    paths-ignore:
+      - "docs/**"
+      - "*.md"
+      - ".github/ISSUE_TEMPLATE/**"
   pull_request:
     branches: [main, master]
+    types: [opened, synchronize, reopened, ready_for_review, labeled]
+    paths-ignore:
+      - "docs/**"
+      - "*.md"
+      - ".github/ISSUE_TEMPLATE/**"
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tier:
+        description: "Test execution tier"
+        type: choice
+        default: "full"
+        options:
+          - auto
+          - short
+          - normal
+          - full
 
 permissions:
   contents: write
+  packages: write
   pull-requests: write
 
 jobs:
   ci:
-    uses: FaserF/repo-template/.github/workflows/reusable-ci.yml@66ea16f155d1a193156f6eea84558dc80321ea03 # v1
+    uses: FaserF/repo-template/.github/workflows/reusable-ci.yml@v5
     with:
-      project_type: "generic"
+      project_type: "flutter"
+      tier: ${{ github.event.inputs.tier || 'auto' }}
     secrets: inherit

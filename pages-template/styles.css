@@ -16,7 +16,7 @@
   --blur: var(--faserf-glass-blur, blur(28px) saturate(170%));
 }
 
-[data-theme="light"] {
+[data-faserf-theme="light"] {
   --bg: #f4f7fb;
   --surface: rgba(255, 255, 255, 0.78);
   --surface-elevated: rgba(255, 255, 255, 0.92);
@@ -133,7 +133,7 @@ a:hover { text-decoration: underline; }
   overflow-x: auto; padding: 14px 16px; border-radius: 12px;
   background: rgba(0, 0, 0, 0.36); border: 1px solid var(--border); font-size: 0.83rem;
 }
-[data-theme="light"] .glass-card pre { background: rgba(15, 23, 42, 0.06); }
+[data-faserf-theme="light"] .glass-card pre { background: rgba(15, 23, 42, 0.06); }
 .glass-card code {
   padding: 2px 6px; border-radius: 6px; background: var(--surface-2);
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.85em;

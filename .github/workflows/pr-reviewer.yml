@@ -5,11 +5,12 @@ on:
     types: [opened, synchronize, reopened, review_requested]
 
 permissions:
-  contents: read
+  contents: write
+  packages: write
   pull-requests: write
   issues: write
 
 jobs:
   review:
-    uses: FaserF/repo-template/.github/workflows/reusable-pr-reviewer.yml@66ea16f155d1a193156f6eea84558dc80321ea03 # v1
+    uses: FaserF/repo-template/.github/workflows/reusable-pr-reviewer.yml@v5
     secrets: inherit

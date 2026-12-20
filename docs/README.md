@@ -1,8 +1,10 @@
-<p align="center">
-  <img src="../assets/logo.png" width="80" alt="NexScore Logo">
-</p>
+---
+title: NexScore Technical Documentation
+---
 
-# NexScore Technical Documentation
+<p align="center">
+  <img src="https://raw.githubusercontent.com/FaserF/NexScore/main/assets/logo.png" width="80" alt="NexScore Logo">
+</p>
 
 Welcome to the official developer documentation for NexScore. This guide covers the system architecture, core backend patterns, game logic modules, and the automated CI/CD pipeline.
 

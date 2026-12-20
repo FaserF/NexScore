@@ -1,0 +1,16 @@
+name: Dev Version Bump
+
+on:
+  pull_request:
+    types: [closed]
+    branches: [main, master]
+
+permissions:
+  contents: write
+  packages: write
+
+jobs:
+  dev-bump:
+    if: github.event.pull_request.merged == true
+    uses: FaserF/repo-template/.github/workflows/reusable-dev-bump.yml@v5
+    secrets: inherit

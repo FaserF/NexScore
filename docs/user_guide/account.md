@@ -29,8 +29,9 @@ Rather than storing your data on our servers, NexScore can serialize your entire
 2. **Manual Backup**: Tap the **Upload/Backup** icon in the GitHub Gist tile. Your entire local SQLite database (all players, completed sessions, and app settings) is converted to a JSON file and uploaded as a private Gist named `nexscore_backup.json`.
 3. **Manual Restore**: On a new device (or after clearing your browser data), sign in with the same GitHub account and tap the **Download/Restore** icon. Your data will be fetched from GitHub and restored instantly, overwriting the empty local database.
 
-!!! important "Privacy & Security Guarantee"
-    NexScore ONLY requests the `gist` scope. We cannot read your private repositories, see your organization data, or access your code. Furthermore, the backup Gist is explicitly created as **private**, meaning only you (and the NexScore app while you are logged in) can view the file on GitHub.com.
+:::caution[Privacy & Security Guarantee]
+NexScore ONLY requests the `gist` scope. We cannot read your private repositories, see your organization data, or access your code. Furthermore, the backup Gist is explicitly created as **private**, meaning only you (and the NexScore app while you are logged in) can view the file on GitHub.com.
+:::
 
 ---
 

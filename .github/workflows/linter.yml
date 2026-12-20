@@ -8,7 +8,8 @@ on:
 
 permissions:
   contents: read
+  packages: read
 
 jobs:
   lint:
-    uses: FaserF/repo-template/.github/workflows/reusable-linter.yml@66ea16f155d1a193156f6eea84558dc80321ea03 # v1
+    uses: FaserF/repo-template/.github/workflows/reusable-linter.yml@v5

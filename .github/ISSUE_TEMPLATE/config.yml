@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
-  - name: 💬 Discussion
-    url: https://github.com/FaserF/ScorePlay/discussions
-    about: Ask questions and chat with the community
-  - name: 📖 Documentation
-    url: https://faserF.github.io/ScorePlay
-    about: Read the ScorePlay documentation and game rule guides
+  - name: 🤖 Hermes AI Fleet Assistant
+    url: https://github.com/apps/faserf-hermes-agent
+    about: Learn more about autonomous triage, AI PR reviews, and bot commands powered by faserf-hermes-agent[bot].
+  - name: 💬 GitHub Discussions
+    url: https://github.com/FaserF/NexScore/discussions
+    about: Ask questions, share ideas, and connect with other users.

@@ -43,5 +43,6 @@ To keep your data safe across devices, we recommend signing in:
 2. Sign in with **Google** (best for mobile/web) or **GitHub** (great for power users).
 3. Once signed in, your sessions and players will sync automatically.
 
-!!! tip "GitHub Power Users"
-    If you sign in with GitHub, you can use the **Gist Backup** feature to save your data as a private Gist in your own account. This gives you full control and ownership of your gaming history!
+:::tip[GitHub Power Users]
+If you sign in with GitHub, you can use the **Gist Backup** feature to save your data as a private Gist in your own account. This gives you full control and ownership of your gaming history!
+:::

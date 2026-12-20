@@ -30,7 +30,7 @@ A cross-platform score tracker for your favourite card and board games.
 
 > Browse the interactive documentation UI at **[https://faserf.github.io/NexScore/](https://faserf.github.io/NexScore/)** — featuring full-text search, dark/light mode, configuration guides, and FAQ.
 
-[🛡️ Security](https://faserf.github.io/NexScore/security/) · [📄 Audio Credits](https://faserf.github.io/NexScore/audio-credits/) · [📄 Readme](https://faserf.github.io/NexScore/readme/) · [📄 Release Notes](https://faserf.github.io/NexScore/release-notes/)
+[🛡️ Security](https://faserf.github.io/NexScore/security/) · [📄 Audio Credits](https://faserf.github.io/NexScore/audio_credits/) · [📄 Readme](https://faserf.github.io/NexScore/readme/) · [📄 Release Notes](https://faserf.github.io/NexScore/release_notes/)
 <!-- readme:docs-end -->
 
 <!-- readme:custom-start -->
@@ -117,15 +117,6 @@ flutter build ipa --no-codesign --release
 
 ---
 
-## 🤝 Contributing
-
-We follow a high-standard "Clean Code" policy.
-1. [Report a Bug](https://github.com/FaserF/NexScore/issues/new?template=bug_report.yml)
-2. [Request a Feature](https://github.com/FaserF/NexScore/issues/new?template=feature_request.yml)
-3. Check the **[Developer Guide](docs/README.md#contributing)** before submitting PRs.
-
----
-
 ## 📜 Legal & Attribution
 
 **Created by [FaserF](https://fabiseitz.de)**
@@ -155,7 +146,7 @@ Download the latest release APK/build from [GitHub Releases](https://github.com/
 
 </div>
 
-More sponsorship options: [https://fabiseitz.de/sponsor.html](https://fabiseitz.de/sponsor.html)
+More sponsorship options: [https://github.com/sponsors/FaserF](https://github.com/sponsors/FaserF)
 <!-- readme:support-end -->
 
 <!-- readme:footer-start -->

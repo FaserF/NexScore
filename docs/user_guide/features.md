@@ -23,7 +23,7 @@ The **Leaderboard** tab is where rivalries are settled. NexScore automatically a
 
 - **Overall Stats**: View the total number of games played, total wins, and an absolute point sum across all game types.
 - **Win Percentages**: See at a glance who is statistically the strongest player in your group.
-- **Game-Specific Filtering**: *(Coming Soon)* Drill down to see who is specifically the grandmaster of Wizard or the luckiest at Kniffel.
+- **Game-Specific Filtering**: Leaderboards currently aggregate stats across all game types; per-game filtering (e.g., Wizard or Kniffel rankings) is planned for a future release.
 
 ## 📜 Session History
 

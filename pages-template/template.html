@@ -64,10 +64,10 @@
       });
       const root = document.documentElement;
       const saved = localStorage.getItem("faserf-pages-theme");
-      if (saved === "light") root.setAttribute("data-theme", "light");
+      if (saved === "light") root.setAttribute("data-faserf-theme", "light");
       document.getElementById("themeToggle")?.addEventListener("click", () => {
-        const next = root.getAttribute("data-theme") === "light" ? "" : "light";
-        if (next) root.setAttribute("data-theme", next); else root.removeAttribute("data-theme");
+        const next = root.getAttribute("data-faserf-theme") === "light" ? "" : "light";
+        if (next) root.setAttribute("data-faserf-theme", next); else root.removeAttribute("data-faserf-theme");
         localStorage.setItem("faserf-pages-theme", next || "dark");
         window.dispatchEvent(new CustomEvent("faserf-theme-change", { detail: { theme: next || "dark" } }));
       });

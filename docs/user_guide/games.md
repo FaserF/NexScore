@@ -175,5 +175,6 @@ Tailor the party feature sets inside **SipDeck** and **BuzzTap** to your group's
 
 ---
 
-!!! info "Suggestions?"
-    Is your favorite game missing? [Open a Feature Request](https://github.com/FaserF/NexScore/issues/new?template=feature_request.yml) on GitHub and let us know!
+:::note[Suggestions?]
+Is your favorite game missing? [Open a Feature Request](https://github.com/FaserF/NexScore/issues/new?template=feature_request.yml) on GitHub and let us know!
+:::
