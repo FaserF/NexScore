@@ -1,7 +1,9 @@
 # Changelog
 
 ## [0.3.0] - 2026-03-07
+
 ### Added
+
 - **Arschloch**: Officially supports 2-player mode (with a recommended warning banner for authentic experience).
 - **SipDeck**: Massive expansion! Added 110+ premium new cards localized in English and German.
 - **BuzzTap**: Massive expansion! Added 120+ premium new scenarios and tasks localized in English and German.
@@ -12,5 +14,6 @@
 - **Testing**: Added rigorous programmatic unit tests for 2-player content validation and game settings calculations.
 
 ### Fixed
+
 - **SipDeck**: Fixed mobile interface overflow where users could not scroll to the Start button.
 - **Arschloch**: Properly registered missing navigation router path to prevent missing screen errors.

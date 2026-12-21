@@ -42,6 +42,7 @@ Each feature folder is self-contained. For example, `lib/features/players/` cont
 NexScore is an **Offline-First** application. All reads and immediate writes hit a local SQLite database first.
 
 ### Local Storage (`database_service.dart`)
+
 - **Mobile/Desktop**: Uses `sqflite` to manage a native SQLite database.
 - **Web (PWA)**: Uses `sqflite_common_ffi_web` to persist a SQLite database within the browser's IndexedDB. This was a critical architectural choice to ensure PWA users don't lose their data on page reloads.
 
@@ -79,6 +80,7 @@ The SQLite database consists of three primary tables (schema version 3):
 ### Schema Migrations
 
 The database migration logic resides in `DatabaseService._onUpgrade` and handles the following schema upgrades:
+
 - **v1 to v2**: Adds the `emoji` column to the `players` table dynamically.
 - **v2 to v3**: Creates the `player_groups` table to support preset player squads.
 
@@ -87,13 +89,17 @@ The database migration logic resides in `DatabaseService._onUpgrade` and handles
 To allow users to access their data across devices, NexScore implements a robust sync engine.
 
 ### Firebase Sync (Google Sign-In)
+
 When a user authenticates via Google:
+
 1. Local changes are written to SQLite.
 2. A background task attempts to push these changes to Firebase Cloud Firestore, keyed by the user's `ownerUid`.
 3. The app listens to Firestore snapshots to pull down changes made on other devices.
 
 ### GitHub Gist Backup (GitHub Sign-In)
+
 For privacy-conscious or power users, NexScore offers a "Bring Your Own Storage" model via GitHub Gists.
+
 1. The app requests the `gist` OAuth scope during sign-in.
 2. The user initiates a backup manually via the Profile screen.
 3. The `GistSyncService` serializes the entire local SQLite database (players and sessions) into a single JSON file.

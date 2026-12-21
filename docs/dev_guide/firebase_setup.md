@@ -55,7 +55,7 @@ Complete developer guide for configuring **Google Sign-In** (Firestore) and **Gi
 
 ### 2.1 Create Firebase Project
 
-1. Go to https://console.firebase.google.com/
+1. Go to <https://console.firebase.google.com/>
 2. Click **"Add project"** → name it `nexscore` (or reuse existing)
 3. Disable Google Analytics (optional, not needed for auth)
 4. Click **Create Project**
@@ -68,9 +68,11 @@ Complete developer guide for configuring **Google Sign-In** (Firestore) and **Gi
    - Click **Save**
 3. Enable **GitHub**:
    - You will be shown a **callback URL** like:
+
      ```
      https://nexscore-XXXXX.firebaseapp.com/__/auth/handler
      ```
+
    - **Copy this URL** – you'll need it in [Step 3](#3-github-oauth-app-setup)
    - Leave the Client ID / Secret fields empty for now
    - Click **Save** (you'll come back to fill them in)
@@ -78,6 +80,7 @@ Complete developer guide for configuring **Google Sign-In** (Firestore) and **Gi
 ### 2.3 Register Platform Apps
 
 #### Web App
+
 1. Firebase Console → Project Settings → **General** → **"Add app"** → Web (`</>`)
 2. Choose a nickname (e.g. `nexscore-web`)
 3. **Enable Firebase Hosting** – optional (we use GitHub Pages / Docker)
@@ -98,6 +101,7 @@ const firebaseConfig = {
 > You need the **`apiKey`**, **`authDomain`**, **`projectId`**, **`storageBucket`**, **`messagingSenderId`**, and **`appId`** values.
 
 #### Android App
+
 1. Firebase Console → Project Settings → **General** → **"Add app"** → Android
 2. Package name: `de.fabiseitz.nex_score` (matches `build.gradle.kts`)
 3. Download `google-services.json`
@@ -122,6 +126,7 @@ plugins {
 ```
 
 #### iOS App
+
 1. Firebase Console → Project Settings → **General** → **"Add app"** → Apple
 2. Bundle ID: `de.fabiseitz.nexScore` (check your `ios/Runner.xcodeproj`)
 3. Download `GoogleService-Info.plist`
@@ -145,7 +150,7 @@ Add ALL domains where the app will be served:
 
 ## 3. GitHub OAuth App Setup
 
-1. Go to https://github.com/settings/developers
+1. Go to <https://github.com/settings/developers>
 2. Click **"New OAuth App"**
 3. Fill in:
 
@@ -205,6 +210,7 @@ Add the following lines **before** the `<script src="flutter_bootstrap.js">` tag
 #### Step 2: Authorized JavaScript Origins
 
 Firebase Console → **Authentication** → **Settings** → **Authorized domains** must include your GitHub Pages domain:
+
 ```
 faserf.github.io
 ```
@@ -433,6 +439,7 @@ To ensure **Multiplayer** works on your GitHub Pages PWA, verify this list:
 ## 6. Local Development Quickstart
 
 ### Prerequisites
+
 - Flutter SDK installed (stable channel)
 - Firebase project created (Steps 2 + 3 above)
 - Node.js (for FlutterFire CLI, optional)

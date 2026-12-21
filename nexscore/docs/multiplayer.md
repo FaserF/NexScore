@@ -53,11 +53,13 @@ NexScore supports serverless multiplayer via **Firebase Firestore** using a Room
 A Wizard-inspired trick-taking card game with copyright-safe assets.
 
 ### Card Types
+
 - **4 Elemental Suits**: Flame 🔥, Frost ❄️, Earth 🌿, Wind 💨 (values 1-13 each)
 - **Wizard** (4 cards): Always wins the trick
 - **Jester** (4 cards): Never wins, can be played anytime
 
 ### Game Flow
+
 1. **Setup**: 3-6 players required
 2. **Dealing**: Round N deals N cards per player
 3. **Trump**: One extra card is revealed as trump
@@ -66,6 +68,7 @@ A Wizard-inspired trick-taking card game with copyright-safe assets.
 6. **Scoring**: Correct bid = 20 + 10×tricks. Wrong bid = -10×|difference|
 
 ### Engine Location
+
 - `lib/features/games/wizard_digital/models/wizard_engine.dart`
 
 ## Live Broadcast Games
@@ -73,26 +76,34 @@ A Wizard-inspired trick-taking card game with copyright-safe assets.
 Games like SipDeck, BuzzTap, WayQuest, and Darts support a "Live Broadcast" mode where the Host controls the game and Clients see a synchronized read-only view with a "Spectating" banner.
 
 The `MultiplayerClientOverlay` widget wraps each game's body and automatically:
+
 - Detects if the user is a client via `isHostProvider`
 - Disables all touch interactions with `IgnorePointer`
 - Shows a yellow "Spectating — Host controls the game" banner
+
 ## Troubleshooting & Debugging
 
 If users experience connectivity issues (404s, timeouts, or infinite loading), NexScore provides built-in diagnostic tools.
 
 ### 1. Diagnostic Dialog
+
 When a multiplayer action fails or times out (15s default), a **Multiplayer Diagnostics** dialog appears automatically. This guides users through:
+
 - Disabling AdBlockers or VPNs (which often block `firestore.googleapis.com`).
 - Checking if the domain is authorized in Firebase.
 - Verifying Anonymous Authentication is enabled.
 
 ### 2. Debug Mode & Log Export
+
 For complex issues, users can enable **Debug Mode** in the settings:
+
 1. Go to **Settings** → **Debug Mode**.
 2. Toggle Debug Mode **ON**. This enables verbose system logging in the background.
 3. Tap **Export Logs** to share a `.txt` file containing the last 5000 system events.
 
 ### 3. Developer Diagnostics
+
 All logs are captured globally. Developers can access them in the browser console (if Debug Mode is ON) or via the exported file.
+
 - **Log Source**: `lib/core/utils/app_logger.dart`
 - **Global Interceptor**: `lib/main.dart` (intercepts `debugPrint`)

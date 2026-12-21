@@ -7,11 +7,13 @@ NexScore is designed as an **offline-first** application, meaning it works flawl
 We currently support two primary providers for authentication. You can access the sign-in options by navigating to the **Account/Profile** tab.
 
 ### 1. Google Sign-In (Recommended)
+
 - **Best for**: The vast majority of users, seamless mobile experiences, and instant synchronization.
 - **How it works**: NexScore uses Firebase Authentication to securely verify your Google account.
 - **Storage**: Your game sessions, player data, and settings are securely synchronized to a private instance on Google Cloud Firestore in real-time. Changes made on your phone will instantly reflect on the Web App.
 
 ### 2. GitHub Sign-In (Power Users)
+
 - **Best for**: Developers, privacy advocates, and users who demand complete ownership and visibility over where their data lives.
 - **How it works**: NexScore uses Firebase Authentication combined with GitHub OAuth.
 - **Storage**: Instead of automatic real-time sync, GitHub users have exclusive access to the **Gist Backup Engine**.
@@ -25,6 +27,7 @@ NexScore provides a unique feature exclusively for users who sign in via GitHub:
 Rather than storing your data on our servers, NexScore can serialize your entire local database and save it as a private [Gist](https://gist.github.com) directly on your own GitHub account.
 
 ### How to use Gist Sync:
+
 1. **Authorize**: Sign in with GitHub on the **Account** tab. NexScore will request the `gist` OAuth scope.
 2. **Manual Backup**: Tap the **Upload/Backup** icon in the GitHub Gist tile. Your entire local SQLite database (all players, completed sessions, and app settings) is converted to a JSON file and uploaded as a private Gist named `nexscore_backup.json`.
 3. **Manual Restore**: On a new device (or after clearing your browser data), sign in with the same GitHub account and tap the **Download/Restore** icon. Your data will be fetched from GitHub and restored instantly, overwriting the empty local database.
