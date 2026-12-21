@@ -25,7 +25,7 @@ Complete developer guide for configuring **Google Sign-In** (Firestore) and **Gi
 
 ## 1. Overview & Architecture
 
-```
+```text
 ┌───────────────────────────────────────────┐
 │            NexScore Flutter App           │
 │                                           │
@@ -69,7 +69,7 @@ Complete developer guide for configuring **Google Sign-In** (Firestore) and **Gi
 3. Enable **GitHub**:
    - You will be shown a **callback URL** like:
 
-     ```
+     ```text
      https://nexscore-XXXXX.firebaseapp.com/__/auth/handler
      ```
 
@@ -202,7 +202,7 @@ Add the following lines **before** the `<script src="flutter_bootstrap.js">` tag
 
 > [!WARNING]
 > The `apiKey` is **not a secret** – it's a public identifier. However, the project should have proper Firebase Security Rules to prevent unauthorized access to data.
-
+>
 > [!NOTE]
 > **GitHub & Google Login via Firebase**
 > Notice that you do not need a separate SDK or script tag for GitHub on the web. The single Firebase initialization block handles OAuth flows for both Google and GitHub out of the box.
@@ -211,7 +211,7 @@ Add the following lines **before** the `<script src="flutter_bootstrap.js">` tag
 
 Firebase Console → **Authentication** → **Settings** → **Authorized domains** must include your GitHub Pages domain:
 
-```
+```text
 faserf.github.io
 ```
 
@@ -430,7 +430,7 @@ To ensure **Multiplayer** works on your GitHub Pages PWA, verify this list:
 
 > [!TIP]
 > Use the **"Diagnostic Dialog"** in the NexScore PWA (found in the Multiplayer room creation screen) to check if the app detected your configuration correctly.
-
+>
 > [!TIP]
 > Firebase web config values (apiKey, authDomain, etc.) are **public identifiers**, not secrets. They can safely be committed to the repo. Security is enforced by Firebase Security Rules, not by hiding these values.
 

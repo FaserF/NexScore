@@ -10,7 +10,7 @@ NexScore employs a variation of **Clean Architecture** combined with **Feature-F
 
 Instead of grouping files by type (e.g., all models together, all views together), NexScore groups files by *business feature*.
 
-```
+```text
 lib/
 ├── core/                  # Cross-cutting concerns
 │   ├── error/             # Standardized Failure classes
