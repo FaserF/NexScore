@@ -52,6 +52,7 @@ A cross-platform score tracker for your favourite card and board games.
 NexScore is built with a focus on **Efficiency, Clarity, and Robustness**. It's not just a score tracker; it's a premium gaming companion designed with a "Backend Profi" philosophy—standardized architecture, high-performance logic, and a stunning glassmorphism UI.
 
 ### Key Highlights
+
 - **Clean Architecture**: Decoupled game logic using Riverpod Notifiers for reactive, predictable state management.
 - **Profi Backend**: Unified `Result<T>` error handling, structured `AppLogger`, and optimized SQLite with database indexes.
 - **Advanced CI/CD**: Fully automated semver versioning (`Stable`, `Beta`, `Dev`) for Android, iOS, Docker, and PWA.
@@ -97,12 +98,15 @@ For deep technical details, see our **[Documentation Guide](docs/README.md)**.
 ## 📦 Deployment & Releases
 
 ### Release Channels
+
 We maintain three release streams:
+
 - **Stable**: For general use.
 - **Beta**: Feature-complete previews of the next release.
 - **Dev**: Bleeding-edge builds directly from the `main` branch.
 
 ### Manual Build (Local)
+
 ```bash
 # Web (Docker)
 docker build -t nexscore-web .
