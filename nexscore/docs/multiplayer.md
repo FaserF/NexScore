@@ -6,7 +6,7 @@ NexScore supports serverless multiplayer via **Firebase Firestore** using a Room
 
 ## Architecture
 
-```
+```text
 ┌─────────────┐          Firestore           ┌─────────────┐
 │    Host      │ ───── /lobbies/{code} ─────▶ │   Client    │
 │  (Controls)  │                              │ (Spectates) │
