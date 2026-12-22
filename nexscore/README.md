@@ -36,6 +36,7 @@ NexScore is a premium, cross-platform score tracking application designed for se
 ## 🎵 Credits & Assets
 
 The following community assets are used in NexScore:
+
 - **SFX**: High-quality UI sounds from [Zapsplat.com](https://www.zapsplat.com) and [FreeSound.org](https://freesound.org).
 - **Typography**: Inter and Outfit via Google Fonts.
 - **Icons**: Material Design Icons collection.
@@ -53,7 +54,9 @@ The following community assets are used in NexScore:
 For detailed rules, architecture, and developer guides, see the [Documentation Hub](./docs/README.md).
 
 ### 🛠 Troubleshooting & Support
+
 If you encounter issues, please:
+
 1. Enable **Debug Mode** in the app settings.
 2. Reproduced the issue.
 3. Use **Export Logs** to share a diagnostic file with the development team.
