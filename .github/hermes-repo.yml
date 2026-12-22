@@ -1,0 +1,86 @@
+line_limit:
+  exclude:
+  - path: nexscore/web/sqflite_sw.js
+    reason: legacy pre-v8 file pending modular split
+  - path: nexscore/lib/features/games/sudoku/presentation/sudoku_screen.dart
+    reason: legacy pre-v8 file pending modular split
+  - path: nexscore/lib/features/games/sipdeck/presentation/sipdeck_screen.dart
+    reason: legacy pre-v8 file pending modular split
+  - path: nexscore/lib/features/games/volleyball/presentation/volleyball_scoreboard.dart
+    reason: legacy pre-v8 file pending modular split
+  - path: nexscore/lib/features/games/buzztap/presentation/buzztap_screen.dart
+    reason: legacy pre-v8 file pending modular split
+  - path: nexscore/lib/features/games/wizard/presentation/wizard_screen.dart
+    reason: legacy pre-v8 file pending modular split
+  - path: nexscore/lib/features/games/kniffel/presentation/kniffel_screen.dart
+    reason: legacy pre-v8 file pending modular split
+  - path: nexscore/lib/features/games/extras/presentation/darts_screen.dart
+    reason: legacy pre-v8 file pending modular split
+  - path: nexscore/lib/features/auth/presentation/profile_screen.dart
+    reason: legacy pre-v8 file pending modular split
+  - path: nexscore/lib/features/games/wizard_digital/presentation/wizard_digital_screen.dart
+    reason: legacy pre-v8 file pending modular split
+  - path: nexscore/lib/features/games/schafkopf_digital/presentation/schafkopf_digital_screen.dart
+    reason: legacy pre-v8 file pending modular split
+  - path: nexscore/third_party/flutter_tts/android/src/main/kotlin/com/eyedeadevelopment/fluttertts/FlutterTtsPlugin.kt
+    reason: legacy pre-v8 file pending modular split
+  - path: nexscore/lib/features/games/factquest/models/factquest_database.dart
+    reason: legacy pre-v8 file pending modular split
+  - path: nexscore/lib/features/games/buzztap/models/buzztap_expansion.dart
+    reason: legacy pre-v8 file pending modular split
+  - path: nexscore/lib/features/games/sipdeck/models/sipdeck_expansion.dart
+    reason: legacy pre-v8 file pending modular split
+  - path: nexscore/lib/features/players/presentation/players_screen.dart
+    reason: legacy pre-v8 file pending modular split
+  - path: nexscore/lib/features/games/presentation/games_list_screen.dart
+    reason: legacy pre-v8 file pending modular split
+  - path: nexscore/lib/features/games/schafkopf/presentation/schafkopf_screen.dart
+    reason: legacy pre-v8 file pending modular split
+  - path: nexscore/lib/features/settings/presentation/settings_screen.dart
+    reason: legacy pre-v8 file pending modular split
+  - path: nexscore/lib/features/games/extras/presentation/phase10_screen.dart
+    reason: legacy pre-v8 file pending modular split
+  - path: nexscore/test_report.json
+    reason: legacy pre-v8 file pending modular split
+  - path: nexscore/lib/features/games/sudoku/providers/sudoku_provider.dart
+    reason: legacy pre-v8 file pending modular split
+  - path: nexscore/lib/features/games/wayquest/presentation/wayquest_screen.dart
+    reason: legacy pre-v8 file pending modular split
+  - path: nexscore/lib/features/games/arschloch_digital/presentation/arschloch_digital_screen.dart
+    reason: legacy pre-v8 file pending modular split
+  - path: nexscore/lib/features/games/phase10_digital/presentation/phase10_digital_screen.dart
+    reason: legacy pre-v8 file pending modular split
+  - path: nexscore/macos/Runner.xcodeproj/project.pbxproj
+    reason: legacy pre-v8 file pending modular split
+  - path: nexscore/third_party/flutter_tts/lib/flutter_tts.dart
+    reason: legacy pre-v8 file pending modular split
+  - path: nexscore/lib/features/games/qwixx_digital/presentation/qwixx_digital_screen.dart
+    reason: legacy pre-v8 file pending modular split
+  - path: nexscore/lib/features/games/romme_digital/presentation/romme_digital_screen.dart
+    reason: legacy pre-v8 file pending modular split
+  - path: nexscore/third_party/flutter_tts/windows/flutter_tts_plugin.cpp
+    reason: legacy pre-v8 file pending modular split
+  - path: nexscore/lib/features/games/sipdeck/models/sipdeck_models.dart
+    reason: legacy pre-v8 file pending modular split
+  - path: nexscore/lib/features/games/sudoku/presentation/sudoku_creator_screen.dart
+    reason: legacy pre-v8 file pending modular split
+  - path: nexscore/ios/Runner.xcodeproj/project.pbxproj
+    reason: legacy pre-v8 file pending modular split
+  - path: nexscore/lib/features/games/kniffel_digital/presentation/kniffel_digital_screen.dart
+    reason: legacy pre-v8 file pending modular split
+  - path: nexscore/lib/features/games/qwixx/presentation/qwixx_screen.dart
+    reason: legacy pre-v8 file pending modular split
+  - path: .github/workflows/release_orchestrator.yml
+    reason: legacy pre-v8 file pending modular split
+  - path: nexscore/lib/features/games/volleyball/models/volleyball_models.dart
+    reason: legacy pre-v8 file pending modular split
+  - path: nexscore/lib/features/games/volleyball/services/volleyball_pdf_service.dart
+    reason: legacy pre-v8 file pending modular split
+  - path: nexscore/lib/features/games/factquest/presentation/factquest_screen.dart
+    reason: legacy pre-v8 file pending modular split
+  - path: nexscore/lib/features/games/extras/presentation/romme_screen.dart
+    reason: legacy pre-v8 file pending modular split
+  - path: nexscore/lib/features/games/arschloch/presentation/arschloch_screen.dart
+    reason: legacy pre-v8 file pending modular split
+  - path: nexscore/third_party/flutter_tts/ios/Classes/SwiftFlutterTtsPlugin.swift
+    reason: legacy pre-v8 file pending modular split
