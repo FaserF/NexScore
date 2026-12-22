@@ -84,3 +84,5 @@ line_limit:
     reason: legacy pre-v8 file pending modular split
   - path: nexscore/third_party/flutter_tts/ios/Classes/SwiftFlutterTtsPlugin.swift
     reason: legacy pre-v8 file pending modular split
+  - path: scripts/render_pages.py
+    reason: legacy pre-v8 file pending modular split
