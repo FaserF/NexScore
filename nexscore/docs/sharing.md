@@ -12,6 +12,7 @@ After finishing a game of **Kniffel**, **Wizard**, **Schafkopf**, or **Qwixx**, 
 4.  Choose your target app (e.g., Instagram Story) from the share sheet.
 
 The shared image includes:
+
 -   The winner's name and emoji.
 -   The game name.
 -   A ranked list of the top players.
