@@ -1,0 +1,24 @@
+name: Virtual Android E2E
+
+on:
+  workflow_dispatch:
+    inputs:
+      package_name:
+        description: "Optional Android package name to smoke test"
+        type: string
+        default: ""
+  schedule:
+    - cron: "30 6 * * *"
+
+permissions:
+  contents: read
+
+jobs:
+  e2e:
+    uses: FaserF/repo-template/.github/workflows/reusable-android-e2e.yml@v7.2.0
+    with:
+      package_name: ${{ inputs.package_name || '' }}
+      maestro_flows_dir: .maestro
+      continue_on_unavailable: true
+      runner: auto
+    secrets: inherit
