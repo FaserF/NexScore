@@ -458,6 +458,9 @@ class SudokuStateNotifier extends Notifier<SudokuGameState> {
         }
 
         final validatedGrid = SudokuGenerator.validateBoard(newGrid, state.variant);
+        if (!isCorrect) {
+          validatedGrid[cellIdx] = validatedGrid[cellIdx].copyWith(isError: true);
+        }
 
         int mistakes = state.mistakes;
         int penalty = 0;
