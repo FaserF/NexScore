@@ -1,9 +1,9 @@
 type: flutter
 profile: full
 keep_local_workflows:
-  - ci_orchestrator.yml
-  - release_orchestrator.yml
-  - deploy_docs.yml
+- ci_orchestrator.yml
+- release_orchestrator.yml
+- deploy_docs.yml
 openhands:
   enabled: true
   auto_triage: true
@@ -40,3 +40,4 @@ readme:
   quick_links: true
   show_support: true
   show_agent_commands: true
+  mode: auto
