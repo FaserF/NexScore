@@ -22,7 +22,7 @@ dependencies:
   cloud_firestore: ^7.0.0
   flex_color_scheme: ^8.4.0
   shared_preferences: ^2.5.4
-  package_info_plus: 10.2.1
+  package_info_plus: 10.2.2
   crypto: ^3.0.6
   uuid: ^4.5.3
   intl: ^0.20.2
