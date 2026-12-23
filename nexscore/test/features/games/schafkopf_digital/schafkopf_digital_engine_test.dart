@@ -34,16 +34,23 @@ void main() {
       var state = engine.initializeGame(['p1', 'p2', 'p3', 'p4']);
       state = engine.dealRound(state);
 
-      // Force called Ace into p3's hand to verify partner detection
-      final grasAce = const BavarianCard(id: 'gras_ass', suit: BavarianSuit.gras, rank: BavarianRank.ass);
-      state = state.copyWith(
-        hands: {
-          'p1': state.hands['p1']!,
-          'p2': state.hands['p2']!,
-          'p3': [grasAce, ...state.hands['p3']!.sublist(1)],
-          'p4': state.hands['p4']!,
-        }
+      // Force called Ace exclusively into p3's hand (swap out if dealt elsewhere) to verify partner detection
+      const grasAce = BavarianCard(id: 'gras_ass', suit: BavarianSuit.gras, rank: BavarianRank.ass);
+      final hands = Map<String, List<BavarianCard>>.fromEntries(
+        state.hands.entries.map((e) => MapEntry(e.key, List<BavarianCard>.from(e.value))),
       );
+      if (!hands['p3']!.any((c) => c.id == grasAce.id)) {
+        final displaced = hands['p3']![0];
+        for (final pid in ['p1', 'p2', 'p4']) {
+          final idx = hands[pid]!.indexWhere((c) => c.id == grasAce.id);
+          if (idx != -1) {
+            hands[pid]![idx] = displaced;
+            break;
+          }
+        }
+        hands['p3']![0] = grasAce;
+      }
+      state = state.copyWith(hands: hands);
 
       state = engine.selectGame(state, 'p1', SchafkopfDigitalGameType.sauspiel, calledSuit: BavarianSuit.gras);
       expect(state.gameType, SchafkopfDigitalGameType.sauspiel);
