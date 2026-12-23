@@ -41,7 +41,6 @@ A cross-platform score tracker for your favourite card and board games.
 
 - **Type:** `flutter`
 - **Repository:** `https://github.com/FaserF/NexScore`
-- **Detected CLI Flags:** 4 option(s)
 
 ## 📋 Prerequisites
 
@@ -56,12 +55,7 @@ cd NexScore
 
 ## ⚙️ Configuration
 
-| Flag | Scope | Type | Description |
-| :--- | :--- | :--- | :--- |
-| `--check` | `cli` | `option` | Detected CLI option |
-| `--out` | `cli` | `option` | Detected CLI option |
-| `--root` | `cli` | `option` | Detected CLI option |
-| `--write` | `cli` | `option` | Detected CLI option |
+No extra runtime configuration keys detected — uses repository defaults.
 
 ## 🔗 Automatic FaserF Ecosystem Connectors
 
