@@ -1,44 +1,84 @@
-file_size_check:
-  exempt_files:
-    - ".github/workflows/release_orchestrator.yml"
-    - "nexscore/ios/Runner.xcodeproj/project.pbxproj"
-    - "nexscore/lib/features/auth/presentation/profile_screen.dart"
-    - "nexscore/lib/features/games/arschloch/presentation/arschloch_screen.dart"
-    - "nexscore/lib/features/games/arschloch_digital/presentation/arschloch_digital_screen.dart"
-    - "nexscore/lib/features/games/buzztap/models/buzztap_expansion.dart"
-    - "nexscore/lib/features/games/buzztap/presentation/buzztap_screen.dart"
-    - "nexscore/lib/features/games/extras/presentation/darts_screen.dart"
-    - "nexscore/lib/features/games/extras/presentation/phase10_screen.dart"
-    - "nexscore/lib/features/games/extras/presentation/romme_screen.dart"
-    - "nexscore/lib/features/games/factquest/models/factquest_database.dart"
-    - "nexscore/lib/features/games/factquest/presentation/factquest_screen.dart"
-    - "nexscore/lib/features/games/kniffel/presentation/kniffel_screen.dart"
-    - "nexscore/lib/features/games/kniffel_digital/presentation/kniffel_digital_screen.dart"
-    - "nexscore/lib/features/games/phase10_digital/presentation/phase10_digital_screen.dart"
-    - "nexscore/lib/features/games/presentation/games_list_screen.dart"
-    - "nexscore/lib/features/games/qwixx/presentation/qwixx_screen.dart"
-    - "nexscore/lib/features/games/qwixx_digital/presentation/qwixx_digital_screen.dart"
-    - "nexscore/lib/features/games/romme_digital/presentation/romme_digital_screen.dart"
-    - "nexscore/lib/features/games/schafkopf/presentation/schafkopf_screen.dart"
-    - "nexscore/lib/features/games/schafkopf_digital/presentation/schafkopf_digital_screen.dart"
-    - "nexscore/lib/features/games/sipdeck/models/sipdeck_expansion.dart"
-    - "nexscore/lib/features/games/sipdeck/models/sipdeck_models.dart"
-    - "nexscore/lib/features/games/sipdeck/presentation/sipdeck_screen.dart"
-    - "nexscore/lib/features/games/sudoku/presentation/sudoku_creator_screen.dart"
-    - "nexscore/lib/features/games/sudoku/presentation/sudoku_screen.dart"
-    - "nexscore/lib/features/games/sudoku/providers/sudoku_provider.dart"
-    - "nexscore/lib/features/games/volleyball/models/volleyball_models.dart"
-    - "nexscore/lib/features/games/volleyball/presentation/volleyball_scoreboard.dart"
-    - "nexscore/lib/features/games/volleyball/services/volleyball_pdf_service.dart"
-    - "nexscore/lib/features/games/wayquest/presentation/wayquest_screen.dart"
-    - "nexscore/lib/features/games/wizard/presentation/wizard_screen.dart"
-    - "nexscore/lib/features/games/wizard_digital/presentation/wizard_digital_screen.dart"
-    - "nexscore/lib/features/players/presentation/players_screen.dart"
-    - "nexscore/lib/features/settings/presentation/settings_screen.dart"
-    - "nexscore/macos/Runner.xcodeproj/project.pbxproj"
-    - "nexscore/test_report.json"
-    - "nexscore/third_party/flutter_tts/android/src/main/kotlin/com/eyedeadevelopment/fluttertts/FlutterTtsPlugin.kt"
-    - "nexscore/third_party/flutter_tts/ios/Classes/SwiftFlutterTtsPlugin.swift"
-    - "nexscore/third_party/flutter_tts/lib/flutter_tts.dart"
-    - "nexscore/third_party/flutter_tts/windows/flutter_tts_plugin.cpp"
-    - "nexscore/web/sqflite_sw.js"
+line_limit:
+  exclude:
+    - path: nexscore/web/sqflite_sw.js
+      reason: Legacy/vendored file pending modular split (9284 lines)
+    - path: nexscore/lib/features/games/sudoku/presentation/sudoku_screen.dart
+      reason: Legacy/vendored file pending modular split (2165 lines)
+    - path: nexscore/lib/features/games/sipdeck/presentation/sipdeck_screen.dart
+      reason: Legacy/vendored file pending modular split (1425 lines)
+    - path: nexscore/lib/features/games/volleyball/presentation/volleyball_scoreboard.dart
+      reason: Legacy/vendored file pending modular split (1260 lines)
+    - path: nexscore/lib/features/games/buzztap/presentation/buzztap_screen.dart
+      reason: Legacy/vendored file pending modular split (1196 lines)
+    - path: nexscore/lib/features/games/wizard/presentation/wizard_screen.dart
+      reason: Legacy/vendored file pending modular split (1082 lines)
+    - path: nexscore/lib/features/games/kniffel/presentation/kniffel_screen.dart
+      reason: Legacy/vendored file pending modular split (953 lines)
+    - path: nexscore/lib/features/games/extras/presentation/darts_screen.dart
+      reason: Legacy/vendored file pending modular split (918 lines)
+    - path: nexscore/lib/features/auth/presentation/profile_screen.dart
+      reason: Legacy/vendored file pending modular split (908 lines)
+    - path: nexscore/lib/features/games/wizard_digital/presentation/wizard_digital_screen.dart
+      reason: Legacy/vendored file pending modular split (890 lines)
+    - path: nexscore/lib/features/games/schafkopf_digital/presentation/schafkopf_digital_screen.dart
+      reason: Legacy/vendored file pending modular split (821 lines)
+    - path: nexscore/third_party/flutter_tts/android/src/main/kotlin/com/eyedeadevelopment/fluttertts/FlutterTtsPlugin.kt
+      reason: Legacy/vendored file pending modular split (815 lines)
+    - path: nexscore/lib/features/games/factquest/models/factquest_database.dart
+      reason: Legacy/vendored file pending modular split (813 lines)
+    - path: nexscore/lib/features/games/buzztap/models/buzztap_expansion.dart
+      reason: Legacy/vendored file pending modular split (807 lines)
+    - path: nexscore/lib/features/games/sipdeck/models/sipdeck_expansion.dart
+      reason: Legacy/vendored file pending modular split (807 lines)
+    - path: nexscore/lib/features/players/presentation/players_screen.dart
+      reason: Legacy/vendored file pending modular split (803 lines)
+    - path: nexscore/lib/features/games/presentation/games_list_screen.dart
+      reason: Legacy/vendored file pending modular split (757 lines)
+    - path: nexscore/lib/features/games/schafkopf/presentation/schafkopf_screen.dart
+      reason: Legacy/vendored file pending modular split (755 lines)
+    - path: nexscore/lib/features/settings/presentation/settings_screen.dart
+      reason: Legacy/vendored file pending modular split (753 lines)
+    - path: nexscore/lib/features/games/extras/presentation/phase10_screen.dart
+      reason: Legacy/vendored file pending modular split (748 lines)
+    - path: nexscore/lib/features/games/sudoku/providers/sudoku_provider.dart
+      reason: Legacy/vendored file pending modular split (737 lines)
+    - path: nexscore/lib/features/games/wayquest/presentation/wayquest_screen.dart
+      reason: Legacy/vendored file pending modular split (722 lines)
+    - path: nexscore/lib/features/games/arschloch_digital/presentation/arschloch_digital_screen.dart
+      reason: Legacy/vendored file pending modular split (719 lines)
+    - path: nexscore/lib/features/games/phase10_digital/presentation/phase10_digital_screen.dart
+      reason: Legacy/vendored file pending modular split (705 lines)
+    - path: nexscore/macos/Runner.xcodeproj/project.pbxproj
+      reason: Legacy/vendored file pending modular split (705 lines)
+    - path: nexscore/third_party/flutter_tts/lib/flutter_tts.dart
+      reason: Legacy/vendored file pending modular split (668 lines)
+    - path: nexscore/lib/features/games/qwixx_digital/presentation/qwixx_digital_screen.dart
+      reason: Legacy/vendored file pending modular split (661 lines)
+    - path: nexscore/lib/features/games/romme_digital/presentation/romme_digital_screen.dart
+      reason: Legacy/vendored file pending modular split (661 lines)
+    - path: nexscore/third_party/flutter_tts/windows/flutter_tts_plugin.cpp
+      reason: Legacy/vendored file pending modular split (659 lines)
+    - path: nexscore/lib/features/games/sipdeck/models/sipdeck_models.dart
+      reason: Legacy/vendored file pending modular split (653 lines)
+    - path: nexscore/lib/features/games/sudoku/presentation/sudoku_creator_screen.dart
+      reason: Legacy/vendored file pending modular split (623 lines)
+    - path: nexscore/ios/Runner.xcodeproj/project.pbxproj
+      reason: Legacy/vendored file pending modular split (620 lines)
+    - path: nexscore/lib/features/games/kniffel_digital/presentation/kniffel_digital_screen.dart
+      reason: Legacy/vendored file pending modular split (614 lines)
+    - path: nexscore/lib/features/games/qwixx/presentation/qwixx_screen.dart
+      reason: Legacy/vendored file pending modular split (608 lines)
+    - path: .github/workflows/release_orchestrator.yml
+      reason: Legacy/vendored file pending modular split (560 lines)
+    - path: nexscore/lib/features/games/volleyball/models/volleyball_models.dart
+      reason: Legacy/vendored file pending modular split (540 lines)
+    - path: nexscore/lib/features/games/volleyball/services/volleyball_pdf_service.dart
+      reason: Legacy/vendored file pending modular split (533 lines)
+    - path: nexscore/lib/features/games/factquest/presentation/factquest_screen.dart
+      reason: Legacy/vendored file pending modular split (531 lines)
+    - path: nexscore/lib/features/games/extras/presentation/romme_screen.dart
+      reason: Legacy/vendored file pending modular split (512 lines)
+    - path: nexscore/lib/features/games/arschloch/presentation/arschloch_screen.dart
+      reason: Legacy/vendored file pending modular split (510 lines)
+    - path: nexscore/third_party/flutter_tts/ios/Classes/SwiftFlutterTtsPlugin.swift
+      reason: Legacy/vendored file pending modular split (506 lines)
