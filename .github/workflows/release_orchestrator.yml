@@ -335,13 +335,28 @@ jobs:
 
   deploy-pwa:
     needs: [version-calc, build-web]
+    if: needs.version-calc.outputs.should_deploy_pages == 'true'
     name: Deploy PWA to GitHub Pages
-    uses: ./.github/workflows/deploy_pages.yml
-    with:
-      deploy_pwa: true
-      web_artifact_name: 'nexscore-release-web'
-      version_name: ${{ needs.version-calc.outputs.version_name }}
-      is_beta: ${{ github.event.inputs.release_type == 'beta' }}
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Download Web Artifact
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
+        with:
+          name: nexscore-release-web
+          path: _site
+      - name: Upload Pages Artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
 
   create-release:
     needs: [version-calc, sync-version, build-web]

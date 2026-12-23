@@ -45,6 +45,7 @@ Thumbs.db
 /tmp/
 *.txt
 *.log
+test_report.json
 .gemini/
 .agents/
 # Symbolication related
