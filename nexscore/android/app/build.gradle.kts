@@ -13,7 +13,7 @@ dependencies {
 
 android {
     namespace = "de.fabiseitz.nex_score"
-    compileSdk = flutter.compileSdkVersion
+    compileSdk = 37
     ndkVersion = flutter.ndkVersion
 
     compileOptions {

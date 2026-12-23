@@ -490,10 +490,10 @@ flutter run -d iphone    # iOS
 
 | File | Purpose |
 |---|---|
-| [`lib/features/auth/presentation/profile_screen.dart`](../nexscore/lib/features/auth/presentation/profile_screen.dart) | Auth UI, login buttons, provider detection |
-| [`lib/core/sync/gist_sync_service.dart`](../nexscore/lib/core/sync/gist_sync_service.dart) | GitHub Gist backup/restore API |
+| [`lib/features/auth/presentation/profile_screen.dart`](../../nexscore/lib/features/auth/presentation/profile_screen.dart) | Auth UI, login buttons, provider detection |
+| [`lib/core/sync/gist_sync_service.dart`](../../nexscore/lib/core/sync/gist_sync_service.dart) | GitHub Gist backup/restore API |
 | [`web/index.html`](https://github.com/FaserF/NexScore/blob/main/nexscore/web/index.html) | Firebase SDK + config for web |
-| [`android/app/google-services.json`](../nexscore/android/app/) | Firebase config for Android (you create this) |
-| [`ios/Runner/GoogleService-Info.plist`](../nexscore/ios/Runner/) | Firebase config for iOS (you create this) |
-| [`Dockerfile`](../nexscore/Dockerfile) | Web build + serve |
-| [`.github/workflows/release_orchestrator.yml`](../.github/workflows/release_orchestrator.yml) | Release workflow |
+| [`android/app/google-services.json`](../../nexscore/android/app/) | Firebase config for Android (you create this) |
+| [`ios/Runner/GoogleService-Info.plist`](../../nexscore/ios/Runner/) | Firebase config for iOS (you create this) |
+| [`Dockerfile`](../../nexscore/Dockerfile) | Web build + serve |
+| [`.github/workflows/release_orchestrator.yml`](../../.github/workflows/release_orchestrator.yml) | Release workflow |
