@@ -5,6 +5,7 @@ import '../../../../core/models/player_model.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../../../../core/models/drink_intensity.dart';
 import '../../../../core/i18n/app_localizations.dart';
+import '../../../../core/theme/faserf_tokens.dart';
 import '../../../../core/providers/active_players_provider.dart';
 import '../models/buzztap_models.dart';
 import '../providers/buzztap_provider.dart';
@@ -106,9 +107,9 @@ class _BuzzTapScreenState extends ConsumerState<BuzzTapScreen>
         colorScheme: ColorScheme.fromSeed(
           seedColor: Colors.amber,
           brightness: Brightness.dark,
-          surface: const Color(0xFF121212),
+          surface: FaserfDarkColors.surface,
         ),
-        scaffoldBackgroundColor: const Color(0xFF0F0F0F),
+        scaffoldBackgroundColor: FaserfDarkColors.bg,
       ),
       child: Scaffold(
         appBar: AppBar(
@@ -964,11 +965,11 @@ class _BuzzTapScreenState extends ConsumerState<BuzzTapScreen>
                 colorScheme: ColorScheme.fromSeed(
                   seedColor: Colors.amber,
                   brightness: Brightness.dark,
-                  surface: const Color(0xFF121212),
+                  surface: FaserfDarkColors.surface,
                 ),
               ),
               child: Container(
-                color: const Color(0xFF121212),
+                color: FaserfDarkColors.surface,
                 child: ListView(
                   padding: const EdgeInsets.all(16),
                   children: [
@@ -1055,7 +1056,7 @@ class _BuzzTapScreenState extends ConsumerState<BuzzTapScreen>
             l10n.get('category_help_title'),
             style: const TextStyle(color: Colors.white),
           ),
-          backgroundColor: const Color(0xFF1E1E1E), // Dark theme match
+          backgroundColor: FaserfDarkColors.surface2, // Dark theme match
           content: SingleChildScrollView(
             child: Column(
               mainAxisSize: MainAxisSize.min,

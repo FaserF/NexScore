@@ -4,6 +4,7 @@ import 'package:go_router/go_router.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import '../../../../core/i18n/app_localizations.dart';
 import '../../../../core/theme/widgets/glass_container.dart';
+import '../../../../core/theme/faserf_tokens.dart';
 import '../../../../core/theme/widgets/animated_scale_button.dart';
 import '../../../../core/providers/audio_provider.dart';
 import '../../../../core/services/audio_service.dart';
@@ -54,7 +55,7 @@ class _SudokuCampaignScreenState extends ConsumerState<SudokuCampaignScreen> {
     final completedLevelsAsync = ref.watch(completedCampaignLevelsProvider);
 
     return Scaffold(
-      backgroundColor: const Color(0xFF0D0E15),
+      backgroundColor: FaserfDarkColors.bg,
       appBar: AppBar(
         title: Text(
           l10n.get('game_sudoku_academy'),

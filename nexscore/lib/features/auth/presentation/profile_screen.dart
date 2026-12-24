@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../../core/i18n/app_localizations.dart';
+import '../../../core/theme/faserf_tokens.dart';
 import '../providers/auth_providers.dart';
 import '../../../core/sync/gist_sync_service.dart';
 import '../../settings/provider/settings_provider.dart';
@@ -358,7 +359,7 @@ class _SignedInViewState extends ConsumerState<_SignedInView> {
                         : 'Google (${l10n.get('account_backup')})',
                   ),
                   avatar: const Icon(Icons.cloud_done, size: 16),
-                  backgroundColor: const Color(0xFFE8F5E9),
+                  backgroundColor: FaserfLightColors.okSoft,
                 ),
               if (isGitHub)
                 Chip(

@@ -1,4 +1,4 @@
-﻿eco: app
+eco: app
 type: flutter
 branch: main
 features:

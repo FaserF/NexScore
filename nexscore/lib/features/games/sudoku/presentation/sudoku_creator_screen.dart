@@ -3,6 +3,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import '../../../../core/theme/widgets/animated_scale_button.dart';
+import '../../../../core/theme/faserf_tokens.dart';
 import '../../../../core/providers/audio_provider.dart';
 import '../../../../core/services/audio_service.dart';
 import '../models/sudoku_models.dart';
@@ -294,7 +295,7 @@ class _SudokuCreatorScreenState extends ConsumerState<SudokuCreatorScreen> {
     final size = _selectedVariant == SudokuVariant.mini6x6 ? 6 : 9;
 
     return Scaffold(
-      backgroundColor: const Color(0xFF0D0E15),
+      backgroundColor: FaserfDarkColors.bg,
       appBar: AppBar(
         title: const Text(
           'BOARD CREATOR',

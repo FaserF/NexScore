@@ -6,6 +6,7 @@ import 'package:audioplayers/audioplayers.dart';
 import '../../../../shared/widgets/custom_confetti.dart';
 import '../../../../core/i18n/app_localizations.dart';
 import '../../../../core/theme/widgets/glass_container.dart';
+import '../../../../core/theme/faserf_tokens.dart';
 import '../../../../core/theme/widgets/animated_scale_button.dart';
 import '../../../../core/providers/audio_provider.dart';
 import '../../../../core/services/audio_service.dart';
@@ -2063,8 +2064,8 @@ _SudokuThemeColors _getThemeColors(SudokuTheme theme, ColorScheme systemCs) {
   return switch (theme) {
     SudokuTheme.aether => _SudokuThemeColors(
         brightness: Brightness.dark,
-        background: const Color(0xFF0D0E15),
-        surface: const Color(0xFF161926),
+        background: FaserfDarkColors.bg,
+        surface: FaserfDarkColors.surface,
         primary: Colors.indigoAccent.shade200,
         accent: Colors.pinkAccent,
         cellBorder: Colors.indigo.shade900,
@@ -2089,8 +2090,8 @@ _SudokuThemeColors _getThemeColors(SudokuTheme theme, ColorScheme systemCs) {
       ),
     SudokuTheme.midnight => _SudokuThemeColors(
         brightness: Brightness.dark,
-        background: const Color(0xFF050B14),
-        surface: const Color(0xFF0B1528),
+        background: FaserfDarkColors.bg,
+        surface: FaserfDarkColors.surface2,
         primary: Colors.blueAccent.shade400,
         accent: Colors.cyanAccent,
         cellBorder: Colors.blue.shade900.withAlpha(150),
@@ -2102,8 +2103,8 @@ _SudokuThemeColors _getThemeColors(SudokuTheme theme, ColorScheme systemCs) {
       ),
     SudokuTheme.cyberpunk => _SudokuThemeColors(
         brightness: Brightness.dark,
-        background: const Color(0xFF111111),
-        surface: const Color(0xFF1E1E1E),
+        background: FaserfDarkColors.bg,
+        surface: FaserfDarkColors.surface2,
         primary: const Color(0xFFEEFF00), // Toxic yellow
         accent: const Color(0xFF00FF66), // Toxic green
         cellBorder: const Color(0xFF333333),

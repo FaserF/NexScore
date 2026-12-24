@@ -6,8 +6,6 @@ line_limit:
       reason: Legacy/vendored file pending modular split (2165 lines)
     - path: nexscore/lib/features/games/sipdeck/presentation/sipdeck_screen.dart
       reason: Legacy/vendored file pending modular split (1425 lines)
-    - path: nexscore/lib/features/games/volleyball/presentation/volleyball_scoreboard.dart
-      reason: Legacy/vendored file pending modular split (1260 lines)
     - path: nexscore/lib/features/games/buzztap/presentation/buzztap_screen.dart
       reason: Legacy/vendored file pending modular split (1196 lines)
     - path: nexscore/lib/features/games/wizard/presentation/wizard_screen.dart
@@ -64,8 +62,6 @@ line_limit:
       reason: Legacy/vendored file pending modular split (623 lines)
     - path: nexscore/ios/Runner.xcodeproj/project.pbxproj
       reason: Legacy/vendored file pending modular split (620 lines)
-    - path: nexscore/lib/features/games/kniffel_digital/presentation/kniffel_digital_screen.dart
-      reason: Legacy/vendored file pending modular split (614 lines)
     - path: nexscore/lib/features/games/qwixx/presentation/qwixx_screen.dart
       reason: Legacy/vendored file pending modular split (608 lines)
     - path: .github/workflows/release_orchestrator.yml
