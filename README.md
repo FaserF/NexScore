@@ -26,9 +26,9 @@ A cross-platform score tracker for your favourite card and board games.
 <!-- readme:header-end -->
 
 <!-- readme:docs-start -->
-## 📖 Website, Live Demo & Documentation
+## 📖 Documentation & Guides
 
-> Explore the website & interactive documentation at **[https://faserf.github.io/NexScore/](https://faserf.github.io/NexScore/)** — featuring full-text search, dark/light mode, configuration guides, and FAQ.
+> Browse the interactive documentation UI at **[https://faserf.github.io/NexScore/](https://faserf.github.io/NexScore/)** — featuring full-text search, dark/light mode, configuration guides, and FAQ.
 
 [🛡️ Security](https://faserf.github.io/NexScore/security/) · [📄 Audio Credits](https://faserf.github.io/NexScore/audio_credits/) · [📄 Readme](https://faserf.github.io/NexScore/readme/) · [📄 Release Notes](https://faserf.github.io/NexScore/release_notes/)
 <!-- readme:docs-end -->
@@ -41,7 +41,6 @@ A cross-platform score tracker for your favourite card and board games.
 
 - **Type:** `flutter`
 - **Repository:** `https://github.com/FaserF/NexScore`
-- **Detected CLI Flags:** 4 option(s)
 
 ## 📋 Prerequisites
 
@@ -56,12 +55,7 @@ cd NexScore
 
 ## ⚙️ Configuration
 
-| Flag | Scope | Type | Description |
-| :--- | :--- | :--- | :--- |
-| `--check` | `cli` | `option` | Detected CLI option |
-| `--out` | `cli` | `option` | Detected CLI option |
-| `--root` | `cli` | `option` | Detected CLI option |
-| `--write` | `cli` | `option` | Detected CLI option |
+No extra runtime configuration keys detected — uses repository defaults.
 
 ## 🔗 Automatic FaserF Ecosystem Connectors
 
