@@ -15,7 +15,7 @@ permissions:
 
 jobs:
   e2e:
-    uses: FaserF/repo-template/.github/workflows/reusable-android-e2e.yml@v8.10.3
+    uses: FaserF/repo-template/.github/workflows/reusable-android-e2e.yml@v11.10.3
     with:
       package_name: ${{ inputs.package_name || '' }}
       maestro_flows_dir: .maestro

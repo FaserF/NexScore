@@ -1,17 +1,16 @@
 <!-- readme:header-start -->
 <!-- ha-marketplace:exclude-start -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=02569b&height=200&section=header&text=NexScore&fontSize=44&fontColor=ffffff&fontAlignY=40&desc=A%20cross-platform%20score%20tracker%20for%20your%20favourite%20card%20and%20board%20games.&descAlignY=68&descSize=18" alt="NexScore Banner" width="100%">
+  <img src="https://opengraph.githubassets.com/1/FaserF/NexScore" alt="NexScore Banner" width="100%">
 </p>
 <!-- ha-marketplace:exclude-end -->
 
 # NexScore
 
 <!-- ha-marketplace:exclude-start -->
-[![CI](https://github.com/FaserF/NexScore/actions/workflows/ci.yml/badge.svg)](https://github.com/FaserF/NexScore/actions/workflows/ci.yml)
-[![GitHub Release](https://img.shields.io/github/v/release/FaserF/NexScore?style=flat-square)](https://github.com/FaserF/NexScore/releases)
+[![CI](https://img.shields.io/github/actions/workflow/status/FaserF/NexScore/ci.yml?label=CI&style=flat-square)](https://github.com/FaserF/NexScore/actions/workflows/ci.yml)
+[![Last Commit](https://img.shields.io/github/last-commit/FaserF/NexScore?style=flat-square)](https://github.com/FaserF/NexScore/commits)
 [![License](https://img.shields.io/github/license/FaserF/NexScore.svg?style=flat-square)](LICENSE)
-[![Hermes Agent](https://img.shields.io/badge/managed_by-Hermes_Fleet_AI-blue.svg)](https://github.com/apps/faserf-hermes-agent)
 [![Documentation](https://img.shields.io/badge/docs-Astro_Starlight-blue.svg?style=flat-square)](https://faserf.github.io/NexScore/)
 <!-- ha-marketplace:exclude-end -->
 
@@ -19,16 +18,13 @@ A cross-platform score tracker for your favourite card and board games.
 
 ## 🧭 Quick Links
 
-| | | | |
-| :--- | :--- | :--- | :--- |
-| [📖 Docs](https://faserf.github.io/NexScore/) | [✨ Features](#-features) | [📦 Installation](#-installation) | [🐛 Issues](https://github.com/FaserF/NexScore/issues) |
-| [🛡️ Security](SECURITY.md) | [🤝 Contributing](#-contributing) | [❤️ Support](#-support-this-project) | [📄 License](#-license) |
+[📖 Docs](https://faserf.github.io/NexScore/) · [✨ Features](#-features) · [📦 Installation](#-installation) · [🐛 Issues](https://github.com/FaserF/NexScore/issues) · [🛡️ Security](SECURITY.md) · [🤝 Contributing](#-contributing) · [❤️ Support](#-support-this-project) · [📄 License](#-license)
 <!-- readme:header-end -->
 
 <!-- readme:docs-start -->
-## 📖 Documentation & Guides
+## 📖 Website, Live Demo & Documentation
 
-> Browse the interactive documentation UI at **[https://faserf.github.io/NexScore/](https://faserf.github.io/NexScore/)** — featuring full-text search, dark/light mode, configuration guides, and FAQ.
+> Explore the website & interactive documentation at **[https://faserf.github.io/NexScore/](https://faserf.github.io/NexScore/)** — featuring full-text search, dark/light mode, configuration guides, and FAQ.
 
 [🛡️ Security](https://faserf.github.io/NexScore/security/) · [📄 Audio Credits](https://faserf.github.io/NexScore/audio_credits/) · [📄 Readme](https://faserf.github.io/NexScore/readme/) · [📄 Release Notes](https://faserf.github.io/NexScore/release_notes/)
 <!-- readme:docs-end -->
@@ -41,6 +37,7 @@ A cross-platform score tracker for your favourite card and board games.
 
 - **Type:** `flutter`
 - **Repository:** `https://github.com/FaserF/NexScore`
+- **Detected CLI Flags:** 4 option(s)
 
 ## 📋 Prerequisites
 
@@ -55,7 +52,12 @@ cd NexScore
 
 ## ⚙️ Configuration
 
-No extra runtime configuration keys detected — uses repository defaults.
+| Flag | Scope | Type | Description |
+| :--- | :--- | :--- | :--- |
+| `--check` | `cli` | `option` | Detected CLI option |
+| `--out` | `cli` | `option` | Detected CLI option |
+| `--root` | `cli` | `option` | Detected CLI option |
+| `--write` | `cli` | `option` | Detected CLI option |
 
 ## 🔗 Automatic FaserF Ecosystem Connectors
 
