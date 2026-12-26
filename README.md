@@ -1,4 +1,8 @@
 <!-- readme:header-start -->
+> **ARCHIVED / MIGRATED:** NexScore has been migrated natively across all 4 platforms (Android TV D-Pad, Android Phone, Windows Desktop `.exe`, and Web PWA) as the opt-in Virtual App plugin `nexscore` inside **[`FaserF/smarthome-launcher`](https://github.com/FaserF/smarthome-launcher)** with shared pure-JVM game engines (`de.faserf:nexscore-core`) and 675 EN/DE party cards in **[`FaserF/repo-template`](https://github.com/FaserF/repo-template)** (`android-packages/nexscore-core`).
+>
+> **Plugin Documentation:** https://faserf.github.io/smarthome-launcher/docs/plugins/nexscore/
+
 <!-- ha-marketplace:exclude-start -->
 <p align="center">
   <img src="https://opengraph.githubassets.com/1/FaserF/NexScore" alt="NexScore Banner" width="100%">
